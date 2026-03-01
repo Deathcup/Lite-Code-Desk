@@ -1,0 +1,66 @@
+:root {
+  --bg: radial-gradient(120% 150% at 5% -5%, #e4f2ff 0%, #f7f9fc 42%, #f4f6fa 100%);
+  --panel-bg: #ffffff;
+  --line: #dde4ec;
+  --text: #1f2b37;
+  --muted: #607386;
+  --accent: #116d62;
+  --accent-soft: #e4f5f0;
+  --panel-shadow: 0 10px 30px -26px rgba(15, 40, 74, 0.42);
+  color: var(--text);
+  font-family: 'Nunito Sans', 'Manrope', 'Segoe UI', sans-serif;
+  font-size: 14px;
+  font-synthesis: none;
+  line-height: 1.4;
+  text-rendering: geometricPrecision;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+}
+
+button {
+  background: #f4f7fb;
+  border: 1px solid #d6dde7;
+  border-radius: 9px;
+  color: var(--text);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  min-height: 32px;
+  padding: 0 12px;
+}
+
+button:hover {
+  background: #eef4fb;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.primary-button {
+  background: linear-gradient(160deg, #147368 0%, #0f5c53 100%);
+  border-color: #0f5c53;
+  color: #f4fbfa;
+}
+
+.primary-button:hover {
+  background: linear-gradient(160deg, #138678 0%, #105f57 100%);
+}
