@@ -25,6 +25,7 @@ export function TerminalPane({ sessionId, workspacePath }: TerminalPaneProps) {
       fontFamily: '"JetBrains Mono", "Consolas", monospace',
       fontSize: 13,
       lineHeight: 1.24,
+      scrollback: 50000,
       theme: {
         background: '#f7fafc',
         foreground: '#1f2937',
